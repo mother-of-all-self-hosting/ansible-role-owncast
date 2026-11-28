@@ -70,6 +70,7 @@
               {{ owncast_container_network }}
           register: owncast_network_deletion_result
           changed_when: owncast_container_network in owncast_network_deletion_result.stdout
+          failed_when: owncast_network_deletion_result.rc != 0 and 'not found' not in owncast_network_deletion_result.stderr
 
 - name: Check existence of Owncast local data path
   ansible.builtin.stat:
