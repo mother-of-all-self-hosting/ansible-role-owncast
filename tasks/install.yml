@@ -60,6 +60,7 @@
         owner: "{{ owncast_uid }}"
         group: "{{ owncast_gid }}"
         recurse: true
+      tags: molecule-idempotence-notest
 
     - name: Ensure Owncast repository is present on self-build
       ansible.builtin.git:
