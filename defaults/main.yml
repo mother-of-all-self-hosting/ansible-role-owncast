@@ -16,7 +16,7 @@ owncast_identifier: owncast
 owncast_base_path: "/{{ owncast_identifier }}"
 owncast_data_path: "{{ owncast_base_path }}/data"
 
-# renovate: datasource=docker depName=gabekangas/owncast versioning=semver
+# renovate: datasource=docker depName=owncast/owncast versioning=semver
 owncast_version: 0.3.0
 
 owncast_uid: ""
@@ -29,7 +29,7 @@ owncast_hostname: ""
 # This value must either be `/` or not end with a slash (e.g. `/owncast`).
 owncast_path_prefix: /
 
-owncast_container_image: "{{ owncast_container_image_registry_prefix }}gabekangas/owncast:{{ owncast_container_image_tag }}"
+owncast_container_image: "{{ owncast_container_image_registry_prefix }}owncast/owncast:{{ owncast_container_image_tag }}"
 owncast_container_image_tag: "{{ owncast_version }}"
 owncast_container_image_registry_prefix: "{{ owncast_container_image_registry_prefix_upstream }}"
 owncast_container_image_registry_prefix_upstream: "{{ owncast_container_image_registry_prefix_upstream_default }}"

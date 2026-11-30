@@ -211,7 +211,7 @@
       {{
         'owncast/owncast'
         if (owncast_container_image_self_build | default(false) | bool)
-        else 'gabekangas/owncast:' + owncast_defaults.owncast_version | string
+        else 'owncast/owncast:' + owncast_defaults.owncast_version | string
       }}
 
 - name: Assert the Owncast container runs the image the scenario asks for
