@@ -65,6 +65,10 @@ Owncast serves its web interface, and answers its public API, from the moment it
 
 The RTMP probe ([`files/rtmp-probe.py`](files/rtmp-probe.py)) speaks enough of the protocol to complete a handshake, open a connection and offer a stream key, which is the point at which Owncast commits to accepting or refusing the broadcast. It deliberately stops there rather than pushing video, so that no broadcasting software (`ffmpeg`, OBS) is needed to run the tests.
 
+### `default-stale-container`
+
+Tests that Owncast is still considered to need a restart when its configuration changed, but the service was not restarted afterwards (e.g. because a previous run failed midway).
+
 ## Running
 
 By default it is configured to run the scenarios on Ubuntu 26.04.
